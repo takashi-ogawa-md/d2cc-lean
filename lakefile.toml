@@ -1,0 +1,6 @@
+name = "d2cc-lean"
+defaultTargets = ["D2cc"]
+
+[[lean_lib]]
+name = "D2cc"
+roots = ["D2cc", "D2cc.Theorems1to7", "D2cc.BeyondAssumptionA", "D2cc.Axioms", "D2cc.WitnessesTheorems1to7", "D2cc.WitnessesBeyondAssumptionA"]

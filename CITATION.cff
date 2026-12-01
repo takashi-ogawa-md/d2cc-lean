@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "d2cc-lean: Machine-checked proofs on summing per-fraction D2cc in brachytherapy"
+abstract: >-
+  Lean 4 proofs, in a voxel model, of when adding per-fraction D2cc (and M2cc) gives a
+  conservative estimate of the cumulative organ-at-risk dose in image-guided brachytherapy:
+  the D2cc sum can under-estimate the true value even when the hottest 2 cm3 is at the same
+  location in every fraction; the M2cc sum is an upper bound of the true M2cc and D2cc for every
+  dose distribution on equal-volume voxels with a common voxel correspondence (2 cm3 being a whole
+  number k of voxels, with at least k voxels per fraction), however the hot spots move between
+  fractions; and upper and lower bounds are derived from per-fraction DVHs (attained for two fractions),
+  including relaxations of exact voxel correspondence. All statements are
+  about the voxel model, not about values reported by a treatment planning system.
+  Scripts for a simple simulation model (no patient data) are included; the radial dose
+  function data must be obtained from the CLRP TG-43 database.
+type: software
+authors:
+  - family-names: Ogawa
+    given-names: Takashi
+    orcid: "https://orcid.org/0009-0001-4735-889X"
+version: 1.0.0
+doi: 10.5281/zenodo.24688210
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - brachytherapy
+  - D2cc
+  - dose accumulation
+  - Lean 4
+  - formal verification
